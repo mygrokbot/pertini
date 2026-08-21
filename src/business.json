@@ -1,0 +1,18 @@
+{
+  "priorita": "7",
+  "nome": "Pertini",
+  "settore": "Pasticceria",
+  "categoria": "Pasticceria",
+  "indirizzo": "Piazza Sandro Pertini, 10",
+  "cap": "73026",
+  "citta": "Melendugno",
+  "provincia": "LE",
+  "telefono": "+39 377 596 3218",
+  "canale": "WhatsApp",
+  "rating": "4.7",
+  "recensioni": "771",
+  "top300": "SI",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Pertini&query_place_id=ChIJA49db_c5RBMRWtaVc4jPxog",
+  "slug": "pertini",
+  "subdomain": "pertini.divalore.studio"
+}
